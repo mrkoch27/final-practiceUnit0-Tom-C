@@ -1,0 +1,29 @@
+
+//Unit Final Practice
+User would access player or team page, and interact with various links and pages. 
+Links and pages would be total team performance based on pitching, fielding, and hitting.
+Player profiles that would user would interact with, would show game logs and box scores.
+Player profiles will show total individual stats, as well as access to team stats.
+User would be capable of opening team page, and access team performance for current and past years.
+User would be able to access prior year perofrmance, along with coach and player profile.//
+
+//Code Example
+
+let oakRidgeRunsScored = [
+    [0, 1, 0, 3, 2, 15, 3],
+    [4, 2, 18, 11, 0, 1, 11, 1, 2],
+    ];
+let oakRidgeRunsAgainst = [
+    [18, 1, 2, 2, 3, 10, 5],
+    [2, 5, 1, 4, 2, 11, 1, 13, 9],
+];
+let oakRidgeTotalRuns = 0;
+for (let i = 0; i < oakRidgeRunsScored.length; i++){
+    for (let j = 0; j < oakRidgeRunsScored[i].length; j++){
+        oakRidgeTotalRuns += oakRidgeRunsScored[i][j]
+    }
+}
+let oakRidgeTotalGames = 0;
+for (let i = 0; i < oakRidgeRunsScored.length; i++){
+    oakRidgeTotalGames += oakRidgeRunsScored[i].length;
+}
